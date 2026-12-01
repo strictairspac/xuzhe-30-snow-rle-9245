@@ -14,10 +14,16 @@ class Status(StrEnum):
     FAILED = "failed"
 
 
+class Billing(StrEnum):
+    OPEN = "closing"
+    CLOSED = "closed"
+
+
 class Action(StrEnum):
     NEW_INPUT = "input.created"
     QUEUE = "run.queued"
     COMPLETE = "run.finished"
+    BILL_CLOSE = "billing.closed"
 
 
 WRITERS = frozenset({Role.ADMIN, Role.OPERATOR})
